@@ -4,4 +4,4 @@
 
 ## 技能列表
 
-- [wechat-miniprogram-launch](./wechat-miniprogram-launch/SKILL.md)：微信小程序上架流程，从选主体和类目、注册拿 AppID、写代码、接云开发，到备案、认证、支付、提审发布。
+- [wechat-miniprogram-launch](./wechat-miniprogram-launch/SKILL.md)：微信小程序上架流程。按 2026-12-02 对照的现行文档整理：选主体和类目、注册拿 AppID、代码与提审要求、备案、认证、个体户主体、虚拟支付和普通支付、主体变更、提审发布。费率与认证价以官方文档和后台当时显示为准。
